@@ -1,0 +1,11 @@
+{
+  "nodes": [
+    { "id": 0, "speaker": "WIZARD", "text": "Ah... another soul wanders into my chamber. Don't be afraid, child.", "next": 1 },
+    { "id": 1, "speaker": "BOY", "text": "Who... who are you? Where am I?", "next": 2 },
+    { "id": 2, "speaker": "WIZARD", "text": "I am but an old traveler, trapped here long before you. But I know the way out.", "next": 3 },
+    { "id": 3, "speaker": "BOY", "text": "You do? Can you show me?", "next": 4 },
+    { "id": 4, "speaker": "WIZARD", "text": "My legs are too old for the journey. But take this — my wand. It will light your path... and protect you from what lurks in the dark.", "next": 5, "action": "GIVE_WAND" },
+    { "id": 5, "speaker": "BOY", "text": "What lurks in the dark?", "next": 6 },
+    { "id": 6, "speaker": "WIZARD", "text": "Things best left unseen. Go now. Follow the tunnel. I will guide you with my voice.", "next": -1, "action": "END_DIALOGUE" }
+  ]
+}

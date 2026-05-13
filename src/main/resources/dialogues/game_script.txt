@@ -1,0 +1,782 @@
+================================================================================
+                         THE RAVINE — FULL GAME SCRIPT
+================================================================================
+                           Written for: The Ravine
+                           Version: 1.0
+                           Characters:
+                             - KRIS (the boy) — innocent, naive, trusting
+                             - HAGGARD (the wizard) — suspicious, mysterious, 
+                               deceptively kind
+                             - SOULS — freed spirits (post-boss)
+================================================================================
+
+
+================================================================================
+                    LEVEL 1 — THE AWAKENING (The Wizard's Chamber)
+================================================================================
+
+[SCENE: A small, circular cave chamber. Near-total darkness except for a single
+torch flickering in the center, casting long, dancing shadows on the rough stone
+walls. KRIS lies unconscious on the cold cave floor, battered from his fall.
+HAGGARD stands over him — a tall, gaunt figure draped in tattered robes, his
+face half-hidden beneath a deep hood. His eyes glint faintly in the torchlight.]
+
+[HAGGARD raises a bony hand over KRIS. His fingers tremble with arcane energy.
+A low hum fills the chamber.]
+
+HAGGARD: (whispering, incantation)
+    "Vitruvius... Azarasus..."
+
+[A pulse of pale light erupts from HAGGARD's palm. It washes over KRIS. The
+boy's fingers twitch. His eyes flutter open. He gasps — disoriented, confused.]
+
+KRIS: (groaning, sitting up slowly)
+    "Wh— where... where am I?"
+
+HAGGARD: (stepping back into the shadows, voice low and smooth)
+    "Ah... you stir at last. I was beginning to wonder if the fall had
+     claimed you entirely."
+
+KRIS: (looking around, panicking)
+    "The fall— I remember! I was walking near the edge and the ground
+     just... broke. Everything went dark."
+
+HAGGARD: (a thin smile, barely visible beneath the hood)
+    "Yes. The ravine has a hunger for the careless. But fortune smiles
+     upon you, child. You landed in my chamber... and I am not without
+     mercy."
+
+KRIS: (squinting at the figure)
+    "Who are you? Are you... trapped down here too?"
+
+HAGGARD: (placing a hand over his chest, bowing slightly)
+    "My name is Haggard. I am... a traveler of sorts. A scholar of the
+     arcane. I have wandered these caverns for longer than you would
+     believe."
+
+KRIS: (hopeful, innocent)
+    "Do you know the way out? My mom is probably worried sick..."
+
+HAGGARD: (a pause — too long, too deliberate)
+    "Out? ...Yes. Yes, I know the way. I have walked every tunnel,
+     every passage. The exit exists, child. But the path to it is...
+     not kind."
+
+KRIS:
+    "What do you mean?"
+
+HAGGARD: (turning toward the darkness beyond the torchlight)
+    "These caves are not empty, Kris."
+
+KRIS: (startled)
+    "How do you know my name?"
+
+HAGGARD: (without turning back)
+    "The spell. Vitruvius Azarasus does not merely wake the body — it
+     reads the soul. A necessary precaution. I needed to know if you
+     were... worth saving."
+
+KRIS: (uneasy, but trusting)
+    "And... am I?"
+
+HAGGARD: (turning back, eyes glinting)
+    "Oh yes. Very much so."
+
+[A brief, uncomfortable silence. HAGGARD reaches into his robes and produces
+a gnarled wooden wand — old, cracked, but pulsing faintly with inner light.]
+
+HAGGARD:
+    "Take this. My old wand. It has served me faithfully, but my
+     traveling days are behind me. These bones are too brittle for
+     the journey ahead."
+
+KRIS: (reaching for it hesitantly)
+    "A wand? Like... magic?"
+
+HAGGARD:
+    "It will do two things for you. Hold it steady, and it will light
+     your path — a torch in the endless dark. Aim it true, and it will
+     cast fire at whatever threatens you."
+
+KRIS: (eyes wide)
+    "There are things that will threaten me?"
+
+HAGGARD: (leaning in close, voice dropping to a whisper)
+    "There are things in this darkness, child, that have not seen light
+     in centuries. They are hungry. They are patient. And they are
+     waiting for you."
+
+KRIS: (swallowing hard)
+    "Can't you come with me? Please?"
+
+HAGGARD: (shaking his head slowly)
+    "My place is here, by this flame. But do not fear — I will be with
+     you. My voice carries far in these tunnels. I will guide you.
+     Every step. Every turn. You will not be alone."
+
+KRIS: (gripping the wand tightly, nodding)
+    "Okay. Okay, I trust you, Haggard."
+
+HAGGARD: (another thin smile — something unreadable in his eyes)
+    "Good. Trust is the most powerful magic of all."
+    (gesturing toward a dark tunnel opening)
+    "Now go. Follow the tunnel. Do not stray from the main path.
+     And whatever you do..."
+
+KRIS:
+    "What?"
+
+HAGGARD: (voice barely audible)
+    "...do not let them get close."
+
+[KRIS takes a shaky breath and walks toward the tunnel. As he passes the
+threshold into darkness, the wand flickers to life in his hand — a small
+sphere of warm orange light, 3 meters in every direction. Behind him,
+HAGGARD watches. The torchlight catches his face for just a moment — and
+the smile there is not kind.]
+
+[END OF LEVEL 1 DIALOGUE]
+
+
+================================================================================
+              LEVEL 2 — THE LABYRINTH (Cave Maze + Monster Introduction)
+================================================================================
+
+[SCENE: KRIS enters a vast network of cave tunnels — a natural labyrinth of
+rough stone. The only light is the wand's feeble glow. Dripping water echoes
+from every direction. The wizard's voice comes as disembodied speech — floating,
+omnipresent, as if the cave walls themselves are speaking.]
+
+--- SECTION 2A: ENTERING THE MAZE ---
+
+HAGGARD: (voice echoing from the walls)
+    "Can you hear me, Kris? Good. The tunnels carry sound well.
+     Perhaps... too well."
+
+KRIS: (whispering)
+    "Haggard? Where do I go? It's so dark..."
+
+HAGGARD:
+    "Forward, child. Always forward. The maze will try to confuse you,
+     to turn you around. But I can see the path. Left at the next fork."
+
+KRIS:
+    "How can you see anything from back there?"
+
+HAGGARD: (amused, mysterious)
+    "I have my ways. The stones speak to those who know how to listen.
+     Now hush — and walk carefully. You are not the only thing breathing
+     in these tunnels."
+
+
+--- SECTION 2B: THE STALKER INTRODUCTION ---
+
+[KRIS rounds a corner. At the edge of his wand light, a FIGURE stands
+motionless — humanoid, pale, with hollow black eyes. It is frozen mid-stride,
+one arm outstretched. KRIS stumbles backward.]
+
+KRIS: (terrified)
+    "HAGGARD! There's— there's something here! It's just standing there!"
+
+HAGGARD: (calm, almost too calm)
+    "Ah. So you've met your first companion. Do not panic, child.
+     That is a Stalker."
+
+KRIS:
+    "A Stalker?! What does it want?!"
+
+HAGGARD:
+    "What do all predators want? But this one plays a peculiar game.
+     It does not chase. It does not lunge. It waits."
+
+KRIS:
+    "Waits for what?"
+
+HAGGARD:
+    "For you to look away."
+
+[Beat.]
+
+HAGGARD: (continuing)
+    "The Stalker is bound by an ancient curse. When your eyes are upon
+     it, it cannot move — frozen like stone. But the moment you turn
+     your gaze... it creeps closer. Silent. Patient. It will follow you
+     through every corridor, every shadow, always stopping the instant
+     you glance back."
+
+KRIS: (voice trembling)
+    "So I just... never look away?"
+
+HAGGARD:
+    "You have two eyes and a wand that casts fire. Use both wisely.
+     Keep the Stalker in your sight when you can. When you must turn
+     away — move quickly. And if you feel its breath on your neck...
+     it is already too late to be gentle. Burn it."
+
+KRIS:
+    "How many are there?"
+
+HAGGARD: (a pause)
+    "...Enough."
+
+
+--- SECTION 2C: THE CLICKER INTRODUCTION ---
+
+[Further into the maze. A new sound — a rapid, wet CLICKING noise, like
+someone snapping their tongue against the roof of their mouth. It echoes
+from a tunnel to the right. Rhythmic. Unsettling.]
+
+KRIS: (freezing)
+    "What is that sound?"
+
+HAGGARD:
+    "Stop. Do not move."
+
+KRIS:
+    "Haggard—"
+
+HAGGARD: (sharp, urgent)
+    "I said do NOT move, Kris. Listen to me very carefully."
+
+[The clicking grows louder. Closer. A shape shuffles into view at the far
+edge of the wand's light — hunched, twitching, its head jerking side to side.
+Its eyes are gone — just scarred, empty sockets. Its mouth hangs open,
+producing that horrible clicking sound.]
+
+HAGGARD: (whispering now)
+    "That is a Clicker. It was human once. Now it is something else
+     entirely. Do you see its eyes?"
+
+KRIS: (barely breathing)
+    "It... it doesn't have any."
+
+HAGGARD:
+    "Precisely. The Clicker is completely blind. It cannot see you.
+     It cannot see the light. It cannot see anything at all. But what
+     it lacks in sight, it has gained tenfold in hearing."
+
+KRIS:
+    "The clicking... is it—?"
+
+HAGGARD:
+    "Echolocation. Like a bat. It sends out those clicks and listens
+     for the echoes. Every footstep you take, every breath, every
+     scrape of your shoe against the stone — it hears it all. And it
+     will find you."
+
+KRIS:
+    "What do I do?"
+
+HAGGARD:
+    "Move. Slowly. One step at a time. Do not run. Do not shuffle.
+     Place each foot like you are walking on glass. The Clicker will
+     wander past if you give it nothing to hear. But if you panic...
+     if you run..."
+
+KRIS:
+    "What happens?"
+
+HAGGARD:
+    "It is faster than you think. And those hands? They do not
+     need eyes to find your throat."
+
+KRIS: (agonized whisper)
+    "Can I fight it?"
+
+HAGGARD:
+    "Your wand will kill it, yes. But the fireball makes a sound too,
+     child. The moment you cast, every Clicker in earshot will know
+     exactly where you are. Choose your battles wisely. Sometimes
+     silence is the sharper weapon."
+
+[KRIS inches past the Clicker, each step painfully slow. The creature's
+head twitches toward him — clicks faster for a moment — then turns away.
+KRIS exhales silently.]
+
+
+--- SECTION 2D: THE RUNNER INTRODUCTION ---
+
+[Deeper in the maze. A new sound — distant, frantic BREATHING. Hyperventilating.
+Then footsteps. Fast. Erratic. Something is running through the tunnels,
+bouncing off walls. Getting closer.]
+
+KRIS:
+    "Something's coming. Fast. Haggard, what—"
+
+HAGGARD:
+    "Run."
+
+KRIS:
+    "What?!"
+
+HAGGARD:
+    "RUN, KRIS! NOW! Left! Go LEFT!"
+
+[KRIS sprints. Behind him, a RUNNER bursts into view — a gaunt, shaking
+figure, body twitching violently, limbs moving in jagged, broken motions.
+Its mouth is open in a permanent silent scream. It CHARGES at full speed,
+slamming into walls as it courses through the tunnels.]
+
+[KRIS ducks around a corner. The Runner smashes past, its footsteps
+thundering away down a different corridor. Silence returns slowly.]
+
+KRIS: (panting, pressed against a wall)
+    "What... the HELL... was that?!"
+
+HAGGARD: (returning to his calm, measured tone)
+    "A Runner. The most... unstable of the three."
+
+KRIS:
+    "It just— it just ran straight at me!"
+
+HAGGARD:
+    "Yes. That is what they do. The Runner is consumed by grief —
+     or madness — or both. Its mind is shattered. All that remains
+     is rage. It does not stalk. It does not listen. It sees you,
+     and it charges. No hesitation. No strategy. Just blind,
+     screaming aggression."
+
+KRIS:
+    "How do I fight something like that?"
+
+HAGGARD:
+    "You don't let it reach you. The Runner is fast — faster than
+     you, if it has a straight line. But it is mindless. It cannot
+     turn well. It crashes into walls, stumbles over its own fury.
+     Use the tunnels. Duck around corners. Let it run past. And when
+     it is disoriented — when it is shaking against a wall, trying
+     to remember which way is forward — that is when you strike."
+
+KRIS:
+    "And if I can't dodge it?"
+
+HAGGARD:
+    "Then you burn it before it reaches you. A fireball will slow it.
+     Two will drop it. But you must be quick, child. The Runner does
+     not give you time to aim."
+
+KRIS: (catching his breath)
+    "Stalkers that move when I'm not looking. Clickers that hear
+     everything. Runners that just... charge. What kind of place is
+     this?"
+
+HAGGARD: (a long, weighted pause)
+    "My home."
+
+
+--- SECTION 2E: ONGOING GUIDANCE (Triggered at various maze points) ---
+
+HAGGARD:
+    "Right here, child. The left passage is a dead end. I can smell
+     the stale air from here."
+
+HAGGARD:
+    "Do you hear that dripping? Follow it. Water flows downward...
+     and downward is the way."
+
+HAGGARD:
+    "You're doing well, Kris. Better than I expected. Most don't
+     make it past the first Stalker."
+
+KRIS:
+    "Most? There have been others?"
+
+HAGGARD: (quickly, deflecting)
+    "Travelers. Long ago. Before my time. Keep moving."
+
+HAGGARD:
+    "There is a chest ahead. Supplies left behind by... previous
+     visitors. Take what you need."
+
+HAGGARD:
+    "Be careful now. I sense movement ahead. Multiple shapes.
+     Keep your wand ready and your eyes sharp."
+
+HAGGARD:
+    "Almost through the maze, child. The mineshaft entrance is close.
+     I can feel the draft. Keep going."
+
+[END OF LEVEL 2 DIALOGUE]
+
+
+================================================================================
+            LEVEL 3 — THE MINESHAFT (Growing Unease + Escalation)
+================================================================================
+
+[SCENE: KRIS enters an abandoned mineshaft. Wooden support beams creak overhead.
+Rusted rail tracks line the floor. The air is thick with dust. Flickering
+lanterns on the walls give feeble, dying light. The atmosphere has shifted —
+heavier, more oppressive. HAGGARD's voice is subtler now, more intimate,
+as if he is whispering directly into KRIS's ear.]
+
+
+--- SECTION 3A: ENTERING THE MINESHAFT ---
+
+HAGGARD:
+    "The mineshaft. Abandoned for decades. Maybe longer. The miners
+     dug too deep, Kris. They found things that were never meant to
+     be found."
+
+KRIS:
+    "What did they find?"
+
+HAGGARD:
+    "Does it matter? They're gone now. Only their tools remain.
+     And the things they unearthed."
+
+KRIS:
+    "You mean there are more monsters here?"
+
+HAGGARD:
+    "More than the maze. The mineshaft is their nest. Their home.
+     They know every tunnel, every shaft, every shadow. You are the
+     intruder here, child. Act like it."
+
+KRIS:
+    "That's not exactly comforting."
+
+HAGGARD: (a dry, low chuckle)
+    "Comfort is a luxury of the surface world. Down here, we deal
+     in survival."
+
+
+--- SECTION 3B: THE MINE CART TUTORIAL ---
+
+[KRIS encounters a mine cart sitting on rails, rusted but intact.]
+
+HAGGARD:
+    "Ah, a mine cart. Still on the tracks. How fortunate."
+
+KRIS:
+    "What good is a rusty cart?"
+
+HAGGARD:
+    "Push it. The noise it makes on the rails will draw the creatures
+     toward it — away from you. A distraction. The Clickers especially
+     will swarm toward the sound like moths to a flame."
+
+KRIS:
+    "Use their senses against them. Smart."
+
+HAGGARD:
+    "Survival is not about strength, Kris. It is about knowing what
+     hunts you... and being cleverer than it."
+
+
+--- SECTION 3C: SOULS HINT / GROWING SUSPICION ---
+
+[KRIS finds a pile of bones near a collapsed tunnel. Old clothes. A rusted
+locket. Evidence of someone who died here long ago.]
+
+KRIS:
+    "Haggard... there are bones here. A lot of them. Someone died here."
+
+HAGGARD: (dismissive)
+    "Miners. They died when the shaft collapsed. A tragedy, nothing more."
+
+KRIS:
+    "These don't look like miner's clothes. And this locket... it has
+     a child's picture in it."
+
+HAGGARD: (a beat too long)
+    "...The ravine claims many, Kris. Young. Old. It does not
+     discriminate. Now keep moving. We're wasting time."
+
+KRIS: (quietly, to himself)
+    "How many people has this place swallowed?"
+
+
+--- SECTION 3D: ESCALATING TENSION ---
+
+HAGGARD:
+    "This old mine... so many have walked these tracks before you.
+     Can you feel them, Kris? The souls that linger here?"
+
+KRIS:
+    "Feel them?"
+
+HAGGARD:
+    "The cold spots. The whispers at the edge of hearing. They were...
+     unlucky. But you — you are different. I can tell."
+
+KRIS:
+    "Different how?"
+
+HAGGARD: (ignoring the question)
+    "Almost there, child. Just a little further. Trust me."
+
+---
+
+HAGGARD:
+    "Don't stop now. They're right behind you."
+
+KRIS: (spinning around — nothing there)
+    "I don't see anything!"
+
+HAGGARD: (softly, almost amused)
+    "Precisely."
+
+---
+
+HAGGARD:
+    "There is a locked gate ahead. You'll need a key. Search the
+     supply crates. The miners were meticulous about locking things
+     away... even when there was no one left to lock them from."
+
+---
+
+HAGGARD:
+    "You're close now, Kris. Very close. The final chamber lies just
+     beyond the shaft's end. The exit. Freedom. Everything I promised
+     you."
+
+KRIS:
+    "You promise it's there?"
+
+HAGGARD:
+    "I promise."
+
+[The way HAGGARD says "I promise" lingers — warm on the surface, hollow
+underneath. KRIS doesn't notice. He presses forward.]
+
+[END OF LEVEL 3 DIALOGUE]
+
+
+================================================================================
+            LEVEL 4 — THE CONFRONTATION (The Betrayal + Boss Fight)
+================================================================================
+
+[SCENE: KRIS emerges from the mineshaft into a massive, circular cave chamber.
+Stalactites hang from the ceiling like teeth. Rock pillars are scattered across
+the floor. A dim, unnatural green-purple glow fills the space — no natural
+source. And there, at the center, stands HAGGARD. No longer a distant voice.
+He is HERE. Physically. Waiting.]
+
+
+--- SECTION 4A: THE REVEAL ---
+
+HAGGARD: (arms spread wide, warm smile)
+    "Kris! You've made it. I knew you would. You're stronger than
+     the others."
+
+KRIS: (exhausted but relieved, running toward him)
+    "Haggard! I— I did it! The Stalkers, the Clickers, everything—
+     I made it through! Where's the exit?"
+
+HAGGARD: (gesturing around the cavern)
+    "Look around you, child. What do you see?"
+
+KRIS: (looking around, confusion setting in)
+    "I see... a cave. Rocks. But no tunnel. No exit. Haggard, where
+     is the way out?"
+
+HAGGARD: (tilting his head, smile unchanging)
+    "You've come so far, little one. I'm so proud of you."
+
+KRIS: (backing up a step)
+    "Haggard. Where is the exit."
+
+HAGGARD: (dropping his arms slowly)
+    "Exit?"
+
+[The torchlight in the cavern flickers. The green-purple glow intensifies.]
+
+HAGGARD: (voice changing — deeper, resonant, no longer warm)
+    "Oh, child... there is no exit."
+
+KRIS:
+    "What?"
+
+HAGGARD: (stepping forward, his shadow stretching unnaturally long)
+    "Every soul that falls into my ravine follows the same path.
+     The same fear. The same desperate hope. And they all end up
+     here. Standing right where you're standing. Looking at me the
+     way you're looking at me now."
+
+KRIS: (raising his wand, hands shaking)
+    "You— you said you'd help me. You said you knew the way!"
+
+HAGGARD: (chuckling — a horrible, echoing sound)
+    "I do know the way, Kris. The way was always here. To me.
+     The bones in the mineshaft? The old clothes, the lockets,
+     the skulls? Those were mine. My collection. Every one of them
+     trusted me. Every one of them followed my voice into the dark.
+     Just. Like. You."
+
+KRIS: (shouting)
+    "You're a monster!"
+
+HAGGARD: (his form beginning to shift — growing taller, limbs elongating,
+          eyes blazing with sickly green fire)
+    "Monster? No, child. I am something far worse. I am patient.
+     I gave you the wand because frightened prey is sweeter when it
+     believes it can fight back. Your light, your hope, your silly
+     little courage — it makes the feast so much... richer."
+
+KRIS: (steadying his wand, gritting his teeth)
+    "Then you made a mistake, Haggard. Because I'm not going to
+     be your next set of bones."
+
+HAGGARD: (fully transformed — towering, monstrous, wreathed in dark fire)
+    "We shall see."
+
+[BOSS FIGHT BEGINS]
+
+
+--- SECTION 4B: BOSS FIGHT — PHASE TRANSITIONS ---
+
+[At 66% HP — HAGGARD staggers. His form cracks with green light.]
+
+HAGGARD: (enraged)
+    "You DARE?! You are NOTHING! A child with a borrowed stick!
+     I have consumed a HUNDRED souls stronger than you!"
+
+---
+
+[At 33% HP — HAGGARD is breaking apart. Ghostly lights flicker around him —
+the trapped souls, stirring.]
+
+HAGGARD: (desperate, afraid for the first time)
+    "No— NO! Stay DOWN! You are MINE! All of you are MINE!"
+
+KRIS:
+    "They're not yours anymore, Haggard. None of us are."
+
+---
+
+[At 0% HP — HAGGARD collapses. His monstrous form disintegrates into
+black smoke. The green fire dies. Silence.]
+
+HAGGARD: (final words, voice fading, almost a whisper)
+    "You... will never forget this place. The ravine... remembers...
+     all who enter..."
+
+[HAGGARD is gone. The cavern goes dark for a moment.]
+
+
+================================================================================
+                 EPILOGUE — THE FREED SOULS (Post-Boss Victory)
+================================================================================
+
+[SCENE: The darkness lifts. Dozens of soft, golden lights rise from the
+ground — the souls of HAGGARD's victims, finally free. They float gently
+around KRIS, warm and luminous. The cave, for the first time, does not
+feel hostile.]
+
+SOUL 1: (a gentle, grateful voice — male, older)
+    "You did it... you actually did it."
+
+SOUL 2: (female, young, almost crying with relief)
+    "Thank you... we've been trapped here so long. So long..."
+
+SOUL 3: (a child's voice, full of wonder)
+    "He can't hurt us anymore? Really?"
+
+KRIS: (looking at the lights, wand lowering)
+    "You're free now. All of you."
+
+SOUL 1:
+    "We can feel it. The chains are broken. His magic is gone."
+
+SOUL 2:
+    "But you — you're still alive. You need to get out of here."
+
+KRIS:
+    "How? There's no exit. He said—"
+
+SOUL 1:
+    "He lied about everything, child. But we know these caves. We've
+     drifted through every tunnel for years. There IS a way out."
+
+SOUL 3:
+    "Follow our light! We know the way! The REAL way!"
+
+[The souls gather into a stream of golden light, flowing toward a crack in
+the cavern wall that KRIS had not noticed before. The crack widens as the
+light touches it — revealing a narrow, upward-sloping tunnel. Fresh air
+drifts down from above.]
+
+SOUL 2:
+    "Follow us, Kris. It's time to go home."
+
+SOUL 1:
+    "You are brave. Braver than any of us were. The ravine chose wrong
+     when it chose you."
+
+[KRIS follows the lights. The tunnel winds upward, growing brighter.
+Natural sunlight — actual, real sunlight — begins to filter in. The air
+grows warm. Birds can be heard. The cave falls away behind him.]
+
+[KRIS emerges from the ravine into a forest clearing. Daylight. Blue sky.
+The souls swirl around him one last time.]
+
+SOUL 2:
+    "Live well, Kris."
+
+SOUL 3:
+    "Don't forget us!"
+
+SOUL 1:
+    "And stay away from ravines."
+
+[The souls drift upward into the sky, fading into the sunlight. KRIS stands
+alone in the clearing, wand still in his hand, breathing. Alive. Changed.]
+
+[SCREEN FADES TO BLACK]
+
+                           YOU ESCAPED THE RAVINE
+
+[END OF GAME SCRIPT]
+
+
+================================================================================
+                        AMBIENT / TRIGGERED LINES
+================================================================================
+These are additional lines triggered at specific gameplay moments, not tied
+to cutscene dialogue.
+
+--- PLAYER TAKES DAMAGE ---
+KRIS: "Agh!"
+KRIS: "No—!"
+KRIS: "Get away from me!"
+
+--- PLAYER HEALTH LOW ---
+KRIS: (breathing heavily, pained)
+    "I can't... take much more of this..."
+
+--- PLAYER PICKS UP HEALTH POTION ---
+KRIS: "This should help..."
+
+--- PLAYER PICKS UP KEY ---
+KRIS: "A key. Wonder what this opens."
+
+--- PLAYER OPENS CHEST ---
+KRIS: "Let's see what's in here..."
+
+--- PLAYER EXAMINES BONES ---
+KRIS: "Someone wasn't so lucky..."
+KRIS: "How long have they been here?"
+
+--- PLAYER READS DEAD-END SIGN ---
+KRIS: "Turn back... great."
+
+--- CLICKER NEARBY (AMBIENT) ---
+[Rapid clicking sounds intensify]
+KRIS: (whispered) "Easy... nice and slow..."
+
+--- RUNNER SPOTTED ---
+KRIS: "Oh no. Oh no no no—"
+
+--- STALKER SPOTTED ---
+KRIS: "Don't blink. Don't look away. Don't—"
+
+--- INVENTORY FULL ---
+KRIS: "I can't carry anything else."
+
+--- PUSHING MINE CART ---
+[Loud metallic scraping on rails]
+KRIS: "That should get their attention..."
+
+================================================================================
+                              END OF SCRIPT
+================================================================================
